@@ -1,0 +1,407 @@
+-- ds.page: film-studio
+spacing: $ds.spaces.vertical-gap.zero
+inset: $ds.spaces.inset-square.zero
+theme-switcher: false
+margin: $ds.spaces.vertical-gap.zero
+document-title: Film Studio || Home
+document-description: Film Studio Template is a landing page template for a website.
+document-image: https://film-studio.fifthtry.site/-/film-studio.fifthtry.site/assets/card-2-dark.jpg
+
+-- ds.column:
+align-content: top-center
+spacing: $ds.spaces.vertical-gap.zero
+margin: $ds.spaces.vertical-gap.zero
+inset: $ds.spaces.inset-square.zero
+
+-- hero.hero-with-background: Excepteur sint occaecat cupidatat non proident
+bg-image: $assets.files.assets.bg-img.jpg
+sub-title: Excepteur | Cupidatat | Proident
+min-height.fixed.px: 650
+
+-- ds.column:
+radius: $ds.radius.zero
+inset: $ds.spaces.inset-square.extra-large
+spacing: $ds.spaces.vertical-gap.extra-large
+
+-- ds.heading-large: What We Offer
+
+-- ds.row:
+wrap: true
+spacing: $ds.spaces.horizontal-gap.large
+spacing if { ftd.device == "mobile" }: $ds.spaces.horizontal-gap.zero
+inset: $ds.spaces.inset-tall.zero-medium
+
+-- card.icon-card: Audio Visual
+icon: $assets.files.assets.icon-1.svg
+width.fixed.px: 350
+
+Impact Stories, Music Animated Videos
+
+-- card.icon-card: Audio 
+icon: $assets.files.assets.icon-3.svg
+width.fixed.px: 350
+
+Podcast
+
+-- card.icon-card: Textual
+icon: $assets.files.assets.icon-2.svg
+width.fixed.px: 350
+
+Report, Books, Newsletters
+
+-- end: ds.row
+
+-- end: ds.column
+
+-- ds.column:
+radius: $ds.radius.zero
+inset: $ds.spaces.inset-tall.zero-medium
+spacing: $ds.spaces.vertical-gap.extra-large
+
+-- ds.heading-large: Previous Work
+
+-- ds.row:
+wrap: true
+spacing: $ds.spaces.horizontal-gap.zero
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-1.jpeg
+hastag: #one #two #three
+cta-link: /
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-2.jpg
+hastag: #one #two #three
+cta-link: /
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-1.jpeg
+hastag: #one #two #three
+cta-link: /
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-2.jpg
+hastag: #one #two #three
+cta-link: /
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-1.jpeg
+hastag: #one #two #three
+cta-link: /
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-2.jpg
+hastag: #one #two #three
+cta-link: /
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-1.jpeg
+hastag: #one #two #three
+cta-link: /
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-2.jpg
+hastag: #one #two #three
+cta-link: /
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-1.jpeg
+hastag: #one #two #three
+cta-link: /
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-2.jpg
+hastag: #one #two #three
+cta-link: /
+
+-- end: ds.row
+
+-- end: ds.column
+
+-- ds.column:
+radius: $ds.radius.zero
+inset if { ftd.device != "mobile"}: $ds.spaces.inset-square.extra-large
+spacing: $ds.spaces.vertical-gap.extra-large
+background.solid: $inherited.colors.background.step-1
+
+-- ds.heading-large: Currently Working On
+align: center
+
+-- ds.row:
+wrap: true
+inset: $ds.spaces.inset-tall.zero-medium
+spacing: $ds.spaces.horizontal-gap.extra-large
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-1.jpeg
+hastag: #one #two #three
+cta-link: /
+
+Excepteur sint occaecat cupidatat non proident
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-2.jpg
+hastag: #one #two #three
+cta-link: /
+
+Excepteur sint occaecat cupidatat non proident
+
+-- card.hastag-card: Transform ideas.
+bg-image: $assets.files.assets.card-1.jpeg
+hastag: #one #two #three
+cta-link: /
+
+Excepteur sint occaecat cupidatat non proident
+
+-- end: ds.row
+
+-- end: ds.column
+
+-- ds.column:
+inset: $ds.spaces.inset-square.zero
+spacing: $ds.spaces.vertical-gap.extra-extra-large
+
+-- ds.column:
+radius: $ds.radius.zero
+inset if { ftd.device != "mobile"}: $ds.spaces.inset-square.extra-large
+spacing if { ftd.device != "mobile"}: $ds.spaces.vertical-gap.extra-large
+
+-- ds.heading-large: Partners in Purpose
+
+-- ds.row:
+wrap: true
+inset: $ds.spaces.inset-square.medium
+background.solid: $inherited.colors.background.step-1
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- card.icon-card:
+icon: $assets.files.assets.logo.svg
+
+-- end: ds.row
+
+-- end: ds.column
+
+-- ds.column:
+inset if { ftd.device != "mobile" }: $ds.spaces.inset-tall.large
+spacing: $ds.spaces.vertical-gap.large
+
+-- ds.heading-large: Testimonials
+align: center
+
+-- testimonials.testimonial-card:
+testimonials: $list-of-testimonials-top
+
+-- end: ds.column
+
+-- ds.column:
+inset: $ds.spaces.inset-square.zero
+spacing: $ds.spaces.vertical-gap.zero
+
+-- ds.column:
+radius: $ds.radius.zero
+inset: $ds.spaces.inset-square.large
+background.solid: $inherited.colors.background.step-1
+
+-- ds.heading-large: Our commitment to sustainability
+
+-- end: ds.column
+
+-- hero.hero-sticky-image: This website takes up ___ C02
+sticky-image: $assets.files.assets.icon-2.svg
+sub-title-1: We follow a low waste process on all our shoots.
+sub-title-2: We even audit our waste in the form of a certificate.
+
+-- end: ds.column
+
+-- ds.column:
+inset if { ftd.device != "mobile" }: $ds.spaces.inset-tall.large
+spacing: $ds.spaces.vertical-gap.large
+background.solid: $inherited.colors.background.step-1
+radius: $ds.radius.zero
+
+-- ds.heading-large: Meet Our Team
+align: center
+
+-- team.member: 
+team-member: $team-member
+
+-- end: ds.column
+
+-- end: ds.column
+
+-- ds.column:
+background.image: $assets.files.assets.bg-img.jpg
+inset: $ds.spaces.inset-wide.large
+margin: $ds.spaces.vertical-gap.zero
+radius: $ds.radius.zero
+spacing: $ds.spaces.vertical-gap.small
+height.fixed.vh: 100
+align-content: left
+
+-- ds.column:
+spacing: $ds.spaces.vertical-gap.small
+align-content: left
+
+-- ds.heading-large: Have a story to tell?
+
+-- ds.heading-large: We are all ears.
+
+-- end: ds.column
+
+-- ds.column:
+spacing: $ds.spaces.vertical-gap.small
+align-content: left
+
+-- ds.copy-large: PHONE
+-- ds.copy-large: +91 9035806931
+
+-- end: ds.column
+
+-- ds.column:
+spacing: $ds.spaces.vertical-gap.small
+align-content: left
+
+-- ds.copy-large: E-MAIL
+-- ds.copy-large: get.rerooted@gmail.com
+
+-- end: ds.column
+
+-- end: ds.column
+
+-- end: ds.column
+
+-- end: ds.page
+
+
+
+
+
+
+-- testimonials.testimonial list list-of-testimonials-top:
+
+-- testimonials.testimonial: Fastn
+user: Patrica AVA
+designation: UI Designer
+avatar: $assets.files.assets.avatar.svg
+top: true
+
+A design approach is a general philosophy that may or may not include a guide
+for specific methods that work.
+
+-- testimonials.testimonial: Fastn is power
+user: John
+designation: Fastn Builder
+avatar: $assets.files.assets.avatar.svg
+top: true
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- testimonials.testimonial: Fastn is best
+user: Ana
+designation: Fastn Builder
+avatar: $assets.files.assets.avatar.svg
+top: true
+
+Nam lacinia nisi sed mauris luctus, id vestibulum enim luctus. Integer iaculis
+est a turpis consequat.
+
+-- end: list-of-testimonials-top
+
+
+
+
+
+
+-- team-r.members list team-member:
+
+-- team-r.members: Ana Smith
+profile: Founder and CEO
+image: $assets.files.assets.avatar.svg
+twitter-link: /
+linkedin-link: /
+instagram-link: /
+
+Lorem ipsum dolor sit amet consectetur dolorili adipiscing elit.
+
+-- team-r.members: Sophie Moore
+profile: VP of Marketing
+image: $assets.files.assets.avatar.svg
+twitter-link: /
+linkedin-link: /
+instagram-link: /
+
+Lorem ipsum dolor sit amet consectetur dolorili adipiscing elit.
+
+-- team-r.members: Petrica Cannon
+profile: VP of Product
+image: $assets.files.assets.avatar.svg
+twitter-link: /
+linkedin-link: /
+instagram-link: /
+
+Lorem ipsum dolor sit amet consectetur dolorili adipiscing elit.
+
+-- end: team-member
+
+
+
+
+
+
+
+-- accordion.accordion-list list accordions:
+
+-- accordion.accordion-list: Lorem ipsum dolor sit amet?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- accordion.accordion-list: Lorem ipsum dolor sit amet?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- accordion.accordion-list: Lorem ipsum dolor sit amet?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- accordion.accordion-list: Lorem ipsum dolor sit amet?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- end: accordions
